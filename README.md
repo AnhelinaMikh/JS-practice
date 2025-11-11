@@ -26,6 +26,15 @@ Topics covered:
 
 ---
 
+# Lesson 2: User Interaction and Conditions
+
+This lesson covers two main JavaScript topics:  
+1. **User input/output and dialog windows**  
+2. **Conditional statements**
+
+---
+
+
 ## Notes
 
 - All examples are for learning and experimentation with JavaScript basics.
