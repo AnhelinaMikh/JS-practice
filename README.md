@@ -32,6 +32,40 @@ This lesson covers two main JavaScript topics:
 1. **User input/output and dialog windows**  
 2. **Conditional statements**
 
+Folder: `2 User Interaction`  
+Files:
+- `index.html` — main page for tests and practice
+- `index.js` — scripts with exercises and examples
+
+Topics covered:
+- Dialog windows: prompt(), alert(), confirm()
+- Converting strings to numbers (Number(), unary +)
+- Comparison operators (>, <, >=, <=, ===, !==)
+- Conditional statements (if / else if / else)
+- Ternary operator (condition ? a : b)
+- switch statements
+- Loops: for, while, do...while
+- Iterating arrays and objects
+- DOM manipulation via loops
+
+---
+
+# Lesson 3: Lists, Functions, Callbacks & Generators
+
+Folder: 3 Lists and their styles
+Files: 
+- `index.html`
+- `index.js`
+
+Topics covered:
+
+- Functions: declaration, expression, arrow functions, default parameters, return values, IIFE
+- Lists (arrays): creating, iterating (for, while), rendering to HTML, console.table()
+- Callback functions: passing functions as arguments, practical examples
+- Console tools: console.log(), console.info(), console.warn(), console.error(), console.table(), console.time() / console.timeEnd(), console.assert(), styled messages with %c
+- Function arguments: arguments object (legacy), rest operator ...args (modern)
+- Generators: function*, yield, simple iterators
+ 
 ---
 
 
